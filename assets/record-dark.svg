@@ -1,0 +1,36 @@
+<svg width="340" height="94" viewBox="0 0 340 94" xmlns="http://www.w3.org/2000/svg">
+<title>无人之境 · 陈奕迅</title>
+<defs>
+  <linearGradient id="paper" x2=".91" y2=".31">
+    <stop stop-color="#28232e"/><stop offset=".54" stop-color="#1d2028"/><stop offset="1" stop-color="#191e26"/>
+  </linearGradient>
+  <linearGradient id="groove" x1=".12" y1=".13" x2=".9" y2=".9">
+    <stop stop-color="#232329"/><stop offset=".24" stop-color="#111116"/><stop offset=".42" stop-color="#3d3f48"/><stop offset=".5" stop-color="#63656c"/><stop offset=".56" stop-color="#393a41"/><stop offset=".74" stop-color="#121218"/><stop offset="1" stop-color="#28272c"/>
+  </linearGradient>
+  <linearGradient id="label" x1=".2" y1="0" x2=".66" y2="1">
+    <stop stop-color="#ffe2df"/><stop offset="1" stop-color="#f0aabb"/>
+  </linearGradient>
+<linearGradient id="tint"><stop offset="0.655" stop-color="#ffafc2"/><stop offset="0.655" stop-color="#7f818e"/></linearGradient></defs>
+<rect x=".5" y=".5" width="339" height="93" rx="15" fill="url(#paper)" stroke="#413c47"/>
+<g class="pressing">
+  <circle cx="50" cy="48.6" r="34" fill="#16151b" opacity=".16"/>
+  <circle cx="50" cy="47" r="33.5" stroke="#111116" stroke-width="1.4" fill="url(#groove)"/>
+  <g fill="none" stroke="#0c0b0f" stroke-width=".8" opacity=".53">
+    <circle cx="50" cy="47" r="31.5"/><circle cx="50" cy="47" r="29.5"/>
+    <circle cx="50" cy="47" r="27.6"/><circle cx="50" cy="47" r="25.5"/>
+    <circle cx="50" cy="47" r="23.4"/><circle cx="50" cy="47" r="21.3"/>
+    <circle cx="50" cy="47" r="19.2"/><circle cx="50" cy="47" r="17.1"/>
+  </g>
+  <circle cx="50" cy="47" r="14.5" fill="url(#label)" stroke="#1c1920" stroke-width="1.5"/>
+  <path d="M42 46a8 8 0 0 1 11-6.4M58 48a8 8 0 0 1-9 7" stroke="#ae697f" stroke-width=".9" opacity=".7" fill="none"/>
+  <circle cx="50" cy="47" r="2.3" stroke="#fff" stroke-width=".8" fill="#252329"/>
+</g>
+<g font-family="-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif">
+  <text x="100" y="38" font-size="17" letter-spacing="1.1" font-weight="600" fill="#f4f1f4">无人之境</text>
+  <text x="184" y="38" font-size="12.8" fill="#c3beca">陈奕迅</text>
+</g>
+<path class="wave" d="M101 60.7v2.6M104 61v2M107 60.3v3.4M110 58.9v6.2M113 59.7v4.6M116 60.1v3.8M119 56.8v10.4M122 55.7v12.6M125 55.8v12.4M128 55.8v12.4M131 55.1v13.8M134 56.3v11.4M137 56v12M140 54.8v14.4M143 56v12M146 55.8v12.4M149 56.1v11.8M152 56.9v10.2M155 57v10M158 56.3v11.4M161 56.4v11.2M164 55.2v13.6M167 56.4v11.2M170 55.7v12.6M173 54.1v15.8M176 56.1v11.8M179 56.7v10.6M182 54.9v14.2M185 55.5v13M188 55.9v12.2M191 53.5v17M194 54.9v14.2M197 56.3v11.4M200 53.8v16.4M203 56.2v11.6M206 54.3v15.4M209 54.6v14.8M212 55.7v12.6M215 58.5v7M218 60.7v2.6M221 60.8v2.4M224 61.5v1M227 61.5v1" fill="none" stroke-width="2" stroke-linecap="round" stroke="url(#tint)"/>
+<text class="clock" x="268" y="66" text-anchor="end" font-size="11" font-family="ui-monospace,Menlo,monospace" fill="#c3beca">03:41</text>
+<circle class="press-key" cx="304" cy="47" r="18" fill="#f4f1f4"/>
+<path class="triangle" d="M300 40.8Q300 39.8 301 40.4L311 46.3Q312.1 47 311 47.7L301 53.6Q300 54.2 300 53.2Z" fill="#212129"/>
+</svg>
