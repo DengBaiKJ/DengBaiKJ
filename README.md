@@ -13,10 +13,12 @@
 </p>
 
 <p>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/record-dark.svg">
-    <img width="340" src="./assets/record.svg" alt="陈奕迅《无人之境》 · 03:41（静态唱片卡）">
-  </picture>
+  <a href="https://music.163.com/song?id=64625">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/record-dark.svg">
+      <img width="340" src="./assets/record.svg" alt="在网易云音乐听陈奕迅《无人之境》 · 03:41">
+    </picture>
+  </a>
 </p>
 
 <p>
